@@ -1,0 +1,10 @@
+Approved file: O:\_DRXSites\VN_TKY\OE\100_Production\195_WH_Spare_Parts\195.08.Weekly reports\Approved file
+Lx02_Checking:
+O:\_DRXSites\VN_TKY\OE\100_Production\195_WH_Spare_Parts\195.16.Weekly checking\Lx02_Checking
+Optimain report: O:\_DRXSites\VN_TKY\OE\100_Production\195_WH_Spare_Parts\195.16.Weekly checking\Optimain report
+Price: O:\_DRXSites\VN_TKY\OE\100_Production\195_WH_Spare_Parts\195.16.Weekly checking\Price
+Database: O:\_DRXSites\VN_TKY\OE\100_Production\195_WH_Spare_Parts\195.16.Weekly checking\Database
+
+Are link: 
+KS/VK/Electric: O:\_DRXSites\VN_TKY\OE\100_Production\191_Technician_CC\191.03.Request 
+Toolroom/Lab: O:\_DRXSites\VN_TKY\OE\100_Production\193_Tool_Room\190.01.Databases\Data
